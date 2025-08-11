@@ -54,6 +54,14 @@ project-root/
 
 ---
 
+---
+
+## Demo
+
+* **Demo**: [pixel-dot-art-gen](https://pixel-dot-art-gen.vercel.app)
+
+---
+
 ## 📦 Installation
 
 1. **Clone the repository**
